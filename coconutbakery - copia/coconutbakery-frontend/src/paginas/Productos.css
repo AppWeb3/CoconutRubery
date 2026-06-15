@@ -1,0 +1,84 @@
+/* Contenedor principal */
+.productos-container {
+    padding: 20px;
+}
+
+/* Titulo */
+.productos-titulo {
+    color: #bf6525;
+    font-family: 'Georgia', serif;
+    letter-spacing: 2px;
+    border-bottom: 3px double #8B4513;
+    padding-bottom: 8px;
+    display: inline-block;
+}
+
+/* Mensaje de exito o error */
+.productos-mensaje {
+    color: green;
+    font-size: 13px;
+}
+
+/* Formulario */
+.productos-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+/* Campos del formulario */
+.productos-input {
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #cbd5e0;
+    font-size: 14px;
+}
+
+/* Boton agregar */
+.productos-boton {
+    background-color: #d36e26;
+    color: white;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Tabla */
+.productos-tabla {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.productos-tabla th {
+    background-color: #c07c39;
+    color: white;
+    padding: 10px;
+    text-align: left;
+}
+
+.productos-tabla td {
+    padding: 10px;
+    border-bottom: 1px solid #8b97a4;
+    color: black;
+}
+
+/* Boton editar */
+.btn-editar {
+    background-color: #ecc94b;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-right: 5px;
+}
+
+/* Boton eliminar */
+.btn-eliminar {
+    background-color: #fc8181;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}

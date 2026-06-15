@@ -1,0 +1,44 @@
+/* Contenedor principal */
+.reporte-container {
+    padding: 20px;
+}
+
+/* Titulo */
+.reporte-titulo {
+    color: #ca6b27;
+    font-family: 'Georgia', serif;
+    letter-spacing: 2px;
+    border-bottom: 3px double #bc5d19;
+    padding-bottom: 8px;
+    display: inline-block;
+}
+
+/* Tabla */
+.reporte-tabla {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.reporte-tabla th {
+    background-color: #774018;
+    color: white;
+    padding: 10px;
+    text-align: left;
+}
+
+.reporte-tabla td {
+    padding: 10px;
+    border-bottom: 1px solid #cbd5e0;
+}
+
+/* Boton PDF */
+.reporte-boton {
+    background-color: #cf63b1;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}

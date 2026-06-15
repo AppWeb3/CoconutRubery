@@ -1,0 +1,51 @@
+/* Contenedor principal */
+.eliminados-container {
+    padding: 20px;
+}
+/* Titulo */
+.eliminados-titulo {
+    color: #8B4513;
+    font-family: 'Georgia', serif;
+    letter-spacing: 2px;
+    border-bottom: 3px double #8B4513;
+    padding-bottom: 8px;
+    display: inline-block;
+    margin-bottom: 18px;
+}
+/* Mensaje de exito */
+.eliminados-mensaje {
+    color: green;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+/* Cuando no hay productos eliminados */
+.eliminados-vacio {
+    color: #718096;
+    font-size: 14px;
+}
+/* Tabla */
+.eliminados-tabla {
+    width: 100%;
+    border-collapse: collapse;
+}
+.eliminados-tabla th {
+    background-color: #8B4513;
+    color: white;
+    padding: 10px;
+    text-align: left;
+}
+.eliminados-tabla td {
+    padding: 10px;
+    border-bottom: 1px solid #cbd5e0;
+    color: black;
+}
+/* Boton restaurar */
+.btn-restaurar {
+    background-color: #68D391;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+    color: white;
+}

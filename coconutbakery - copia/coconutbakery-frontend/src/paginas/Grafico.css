@@ -1,0 +1,14 @@
+/* Contenedor principal */
+.grafico-container {
+    padding: 20px;
+}
+
+/* Titulo */
+.grafico-titulo {
+    color: #8B4513;
+    font-family: 'Georgia', serif;
+    letter-spacing: 2px;
+    border-bottom: 3px double #843574;
+    padding-bottom: 8px;
+    display: inline-block;
+}
